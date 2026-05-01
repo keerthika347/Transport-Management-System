@@ -1,9 +1,9 @@
-“Full-stack Transport Management System built using MERN stack with features like authentication, vehicle management, trip tracking, and analytics dashboard.”
-
-
 # 🚛 Transport Management System (TMS)
 
-A full-stack production-ready Transport Management System built with the MERN stack.
+Full-stack Transport Management System built using MERN stack with features like authentication, vehicle management, trip tracking, and analytics dashboard.
+
+
+
 
 ## 📋 Table of Contents
 - [Features](#features)
